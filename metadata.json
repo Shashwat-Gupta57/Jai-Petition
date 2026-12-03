@@ -1,0 +1,6 @@
+{
+  "name": "Class 12th Farewell Petition — Play Jai's Video",
+  "description": "Official student petition demanding that junior Jai's farewell tribute video be screened at the Class 12th farewell ceremony.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
